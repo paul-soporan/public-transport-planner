@@ -1,0 +1,85 @@
+{
+  "transfer_buffer_minutes": 0,
+  "stops": [
+    { "id": "S1", "name": "Central" },
+    { "id": "S2", "name": "Market" },
+    { "id": "S3", "name": "University", "transfer_buffer_minutes": 3 },
+    { "id": "S4", "name": "Harbour" },
+    { "id": "S5", "name": "Airport" },
+    { "id": "S6", "name": "West End" },
+    { "id": "S7", "name": "Museum" }
+  ],
+  "routes": [
+    {
+      "id": "R1",
+      "name": "Line 1",
+      "stop_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "id": "R2",
+      "name": "Line 2",
+      "stop_ids": ["S1", "S4", "S5"]
+    },
+    {
+      "id": "R3",
+      "name": "Line 3",
+      "stop_ids": ["S3", "S6", "S7"]
+    }
+  ],
+  "trips": [
+    {
+      "id": "T1",
+      "route_id": "R1",
+      "stop_times": [
+        { "stop_id": "S1", "arrival": "08:00", "departure": "08:00" },
+        { "stop_id": "S2", "arrival": "08:10", "departure": "08:11" },
+        { "stop_id": "S3", "arrival": "08:20", "departure": "08:20" }
+      ]
+    },
+    {
+      "id": "T2",
+      "route_id": "R1",
+      "stop_times": [
+        { "stop_id": "S1", "arrival": "08:30", "departure": "08:30" },
+        { "stop_id": "S2", "arrival": "08:40", "departure": "08:41" },
+        { "stop_id": "S3", "arrival": "08:50", "departure": "08:50" }
+      ]
+    },
+    {
+      "id": "T3",
+      "route_id": "R2",
+      "stop_times": [
+        { "stop_id": "S1", "arrival": "08:05", "departure": "08:05" },
+        { "stop_id": "S4", "arrival": "08:15", "departure": "08:16" },
+        { "stop_id": "S5", "arrival": "08:25", "departure": "08:25" }
+      ]
+    },
+    {
+      "id": "T4",
+      "route_id": "R2",
+      "stop_times": [
+        { "stop_id": "S1", "arrival": "09:00", "departure": "09:00" },
+        { "stop_id": "S4", "arrival": "09:10", "departure": "09:11" },
+        { "stop_id": "S5", "arrival": "09:20", "departure": "09:20" }
+      ]
+    },
+    {
+      "id": "T5",
+      "route_id": "R3",
+      "stop_times": [
+        { "stop_id": "S3", "arrival": "08:35", "departure": "08:35" },
+        { "stop_id": "S6", "arrival": "08:45", "departure": "08:46" },
+        { "stop_id": "S7", "arrival": "08:55", "departure": "08:55" }
+      ]
+    },
+    {
+      "id": "T6",
+      "route_id": "R3",
+      "stop_times": [
+        { "stop_id": "S3", "arrival": "09:05", "departure": "09:05" },
+        { "stop_id": "S6", "arrival": "09:15", "departure": "09:16" },
+        { "stop_id": "S7", "arrival": "09:25", "departure": "09:25" }
+      ]
+    }
+  ]
+}
